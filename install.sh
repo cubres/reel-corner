@@ -32,12 +32,13 @@ rm -rf "$APP_DIR"
 cp -R "Reel Corner.app" "$APP_DIR"
 
 echo "==> Function keys"
+# fkeys.py writes its own login item there, autostart or not, and expects the folder.
+mkdir -p "$HOME/Library/LaunchAgents"
 python3 fkeys.py install || echo "    (skipped - see the message above)"
 
 sleep 1
 if [ "$AUTOSTART" = 1 ]; then
   echo "==> Autostart at login"
-  mkdir -p "$HOME/Library/LaunchAgents"
   cat > "$AGENT" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
