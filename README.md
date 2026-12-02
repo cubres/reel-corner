@@ -50,8 +50,9 @@ cd reel-corner
 ```
 
 That builds a small native app (~5 MB, ~1% CPU), installs it to `/Applications`,
-starts it at login, and sets up the function keys. Requires macOS 13+ and the Xcode
-command line tools (`xcode-select --install`). No Xcode project, no dependencies.
+starts it, and sets up the function keys. It does not start at login unless you ask:
+run `./install.sh --autostart` for that. Requires macOS 13+ and the Xcode command line
+tools (`xcode-select --install`). No Xcode project, no dependencies.
 
 Prefer the cross-platform build on macOS too? `cd electron && npm install && npm start`.
 
