@@ -5,7 +5,7 @@ always-on-top panel that plays the Instagram Reels feed in the corner of your
 desktop — no browser tab, no window juggling, no clicking. You never touch the
 mouse: one key for the next reel, one to like, one to save.
 
-Your own private goon corner, pinned above everything else, on **macOS and Windows**.
+Pinned above everything else, on **macOS and Windows**.
 
 ```
 F9   next reel          ⌘/Ctrl+F9   start / stop the player
@@ -30,10 +30,7 @@ Every key is configurable, and changes apply while it runs.
 
 ### Windows
 
-Download the installer from [Releases](../../releases), run it, done. It starts with
-Windows and lives in your system tray.
-
-Building it yourself instead:
+There is no ready-made installer yet. Build it with Node.js; the panel then lives in your system tray:
 
 ```bash
 cd electron
@@ -166,12 +163,3 @@ machine.
 
 MIT
 
----
-
-<sub>**Keywords:** doomscroll · doomscrolling · goon corner · gooning · brainrot ·
-infinite scroll · instagram reels · reels viewer · reels player · tiktok style ·
-youtube shorts alternative · always on top · picture in picture · floating video ·
-corner video player · second monitor · background video · desktop widget · menu bar
-app · system tray app · global hotkeys · keyboard shortcuts · productivity ·
-procrastination · macos app · windows app · electron app · swift · appkit · webkit ·
-open source</sub>
